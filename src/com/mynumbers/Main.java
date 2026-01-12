@@ -44,16 +44,16 @@ public class Main {
     public static void main(String[] args) {
 
         // Calling method summarize().
-        System.out.println(new Main().summarize(3L, 9L)); // Output: 12L
+        System.out.println(new Main().summarize(3L, 9L)); // Output: 12
 
         // Calling method differentiate().
-        System.out.println(new Main().differentiate(9L, 3L)); // Output: 6L
+        System.out.println(new Main().differentiate(9L, 3L)); // Output: 6
 
         // Calling method multiply().
-        System.out.println(new Main().multiply(3L, 9L)); // Output: 27L
+        System.out.println(new Main().multiply(3L, 9L)); // Output: 27
 
         // Calling method divide.
-        System.out.println(new Main().divide(9L, 3L)); // Output: 3L
+        System.out.println(new Main().divide(9L, 3L)); // Output: 3
 
     }
 }
